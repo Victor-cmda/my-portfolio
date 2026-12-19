@@ -222,3 +222,49 @@ export const PROJECTS = [
     className: "project-auto",
   },
 ];
+
+export const STACK = [
+  {
+    label: "Backend",
+    note: "C#/.NET services, REST APIs and business logic. Async code and refactoring that keep complex systems maintainable.",
+    items: ["C# / .NET", "ASP.NET Core", "Entity Framework", "REST APIs"],
+  },
+  {
+    label: "DataAndPerformance",
+    note: "Query optimization, caching and parallel processing. Investigating production behavior and expensive operations.",
+    items: ["SQL Server", "Apache Cassandra", "Async / Parallel", "Caching"],
+  },
+  {
+    label: "DistributedSystems",
+    note: "Distributed applications, data-collection integrations and messaging across services, instruments and external APIs.",
+    items: ["Akka.NET", "RabbitMQ / Kafka", "MQTT", "OPC"],
+  },
+  {
+    label: "AcrossTheStack",
+    note: "Enough frontend and tooling to troubleshoot the whole application.",
+    items: ["React", "AngularJS", "Python", "PostgreSQL", "MySQL", "DevOps"],
+  },
+];
+
+export const ABOUT = {
+  paragraphs: [
+    "I’m a backend .NET developer and Systems Analyst based in Foz do Iguaçu, Brazil. My focus is C#/.NET, system integrations, distributed applications, and performance in production.",
+    "I value practical engineering: understanding the problem, evaluating trade-offs, and measuring the impact of changes. My experience with React and frontend development helps me troubleshoot across the application stack.",
+  ],
+  education: {
+    degree: "Bachelor’s degree in Information Technology",
+    school: "UDC Faculdades",
+    period: "2020–2025",
+  },
+};
+
+/** The page is laid out as files in a project. Order = scroll order. */
+export const FILES = [
+  { id: "readme", name: "README.md", folder: null, lang: "md", label: "Overview" },
+  { id: "benchmark", name: "DashboardLoad.bench.cs", folder: "benchmarks", lang: "cs", label: "Performance case" },
+  { id: "projects", name: "Projects.cs", folder: "src", lang: "cs", label: "Projects" },
+  { id: "stack", name: "Skills.csproj", folder: "src", lang: "xml", label: "Tech stack" },
+  { id: "about", name: "about.md", folder: null, lang: "md", label: "About me" },
+  { id: "experience", name: "career.log", folder: null, lang: "log", label: "Experience" },
+  { id: "contact", name: "contact.sh", folder: null, lang: "sh", label: "Contact" },
+];

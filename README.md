@@ -1,6 +1,6 @@
 # Victor Somavilla — Backend .NET Portfolio
 
-A backend-focused personal portfolio built with React, Vite, and Framer Motion. Inspired by the visual storytelling of product launch pages: expressive typography, a scroll-linked product scene, editorial project cards, and restrained motion.
+A backend-focused personal portfolio built with React and Vite, designed to be explored like a codebase: an IDE-style workspace with a file explorer, tabs, line numbers, a status bar, a command palette (`Ctrl/⌘ + K`) and a working terminal (`Ctrl + \``; try `help`, `ls`, `git log`, `open projects` or `sudo hire victor`). Dark and light themes; animations respect reduced-motion settings.
 
 ## Local development
 
@@ -26,7 +26,9 @@ npm run preview
 ## Editing content
 
 - `src/constants/index.js`: projects, work history, verified brand assets, and contact details.
-- `src/components/Impact.jsx`: the dashboard performance case study.
+- `src/constants/index.js` → `FILES`: the "files" shown in the explorer and their order on the page.
+- `src/components/files/`: one component per file/section (README, benchmark, projects, stack, about, career, contact).
+- `src/components/ide/`: the workspace chrome — title bar, explorer, tabs, status bar, command palette and terminal (`TerminalPanel.jsx` holds the commands).
 - `src/assets/brands/SOURCES.md`: official logo sources and content provenance.
 - `src/components/`: overview, project gallery, expertise, about, experience, and contact sections.
 - `src/index.css`: responsive layout, visual design, and motion fallbacks.
